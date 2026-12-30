@@ -1,0 +1,9 @@
+langchain
+langchain-core
+streamlit
+tavily
+beautifulsoup4
+requests
+langchainhub
+langchain-openai
+
